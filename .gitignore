@@ -1,0 +1,6 @@
+## Visual Studio / NuGet
+.vs/
+[Bb]in/
+[Oo]bj/
+packages/
+*.suo
